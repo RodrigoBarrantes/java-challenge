@@ -159,10 +159,12 @@ Requisitos:
 
 Para o cadastro, utilize o seguinte formato de entrada:
 
+```json
 {  
   "titulo": "Estudar Spring Boot",  
   "descricao": "Criar a primeira API REST"  
 }
+```
 
 A resposta deverá incluir o identificador gerado e o status inicial da tarefa.
 
