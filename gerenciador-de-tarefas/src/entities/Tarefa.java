@@ -13,20 +13,16 @@ public class Tarefa {
 
 	}
 
-	public Tarefa(Long id, String titulo, String descricao, boolean concluida) {
-		super();
+	public Tarefa(Long id, String titulo, String descricao) {
+
 		this.id = id;
 		this.titulo = titulo;
 		this.descricao = descricao;
-		this.concluida = concluida;
+		this.concluida = false;
 	}
 
 	public Long getId() {
 		return id;
-	}
-
-	public void setId(Long id) {
-		this.id = id;
 	}
 
 	public String getTitulo() {
